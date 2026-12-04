@@ -58,9 +58,9 @@ To conduct the open circuit and load test on a D.C. shunt generator and to obtai
 
 *[ Insert the circuit diagram here ]*
 
-<img width="1600" height="902" alt="WhatsApp Image 2026-12-02 at 3 53 34 PM" src="https://github.com/user-attachments/assets/9c363bc0-996f-460a-84bf-6f4265875f69" />
+<img width="300" height="200" alt="WhatsApp Image 2026-12-02 at 3 53 34 PM" src="https://github.com/user-attachments/assets/9c363bc0-996f-460a-84bf-6f4265875f69" />
 
-<img width="1491" height="1600" alt="WhatsApp Image 2026-12-02 at 3 53 25 PM" src="https://github.com/user-attachments/assets/dfc6c038-6846-41a8-b43b-fa0a8c7e58a8" />
+<img width="300" height="200" alt="WhatsApp Image 2026-12-02 at 3 53 25 PM" src="https://github.com/user-attachments/assets/dfc6c038-6846-41a8-b43b-fa0a8c7e58a8" />
 
 **Figure 1:** Circuit diagram for OCC and load test of D.C. shunt generator
 
@@ -72,7 +72,7 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 *[ Paste the Virtual Lab OCC simulation screenshot here ]*
 
-<img width="783" height="445" alt="Screenshot 2026-12-02 153101" src="https://github.com/user-attachments/assets/0cbb833f-4df4-43f7-bdee-dfa67e5cc2e4" />
+<img width="300" height="200" alt="Screenshot 2026-12-02 153101" src="https://github.com/user-attachments/assets/0cbb833f-4df4-43f7-bdee-dfa67e5cc2e4" />
 
 **Figure 2:** Virtual Lab simulation – open circuit test
 
@@ -80,7 +80,7 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 *[ Paste the Virtual Lab load test simulation screenshot here ]*
 
-<img width="1026" height="466" alt="Screenshot 2026-12-02 153119" src="https://github.com/user-attachments/assets/58d7d3c6-26a3-4018-9b2b-a0e8e9a6a7ed" />
+<img width="300" height="200" alt="Screenshot 2026-12-02 153119" src="https://github.com/user-attachments/assets/58d7d3c6-26a3-4018-9b2b-a0e8e9a6a7ed" />
 
 **Figure 3:** Virtual Lab simulation – load test
 
@@ -123,7 +123,7 @@ Eg – generated EMF (V); VL – terminal (load) voltage (V); Ia – armature cu
 
 *[ Paste / draw the OCC graph here ]*
 
-<img width="1025" height="457" alt="Screenshot 2026-12-02 153351" src="https://github.com/user-attachments/assets/00ce403c-e780-4cf1-93d6-6d76586364b6" />
+<img width="300" height="200" alt="Screenshot 2026-12-02 153351" src="https://github.com/user-attachments/assets/00ce403c-e780-4cf1-93d6-6d76586364b6" />
 
 **Figure 4:** Open circuit characteristics
 
@@ -131,7 +131,7 @@ Eg – generated EMF (V); VL – terminal (load) voltage (V); Ia – armature cu
 
 *[ Paste / draw the load characteristics graph here ]*
 
-<img width="1040" height="507" alt="Screenshot 2026-12-02 153401" src="https://github.com/user-attachments/assets/a6c71e98-e08f-479d-bf67-4d00cea82e94" />
+<img width="300" height="200" alt="Screenshot 2026-12-02 153401" src="https://github.com/user-attachments/assets/a6c71e98-e08f-479d-bf67-4d00cea82e94" />
 
 **Figure 5:** Load characteristics
 
